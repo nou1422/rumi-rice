@@ -21,6 +21,7 @@ then, grab all of the files on the releases and then just put it where it belong
 * `config.jsonc` → `~/.config/fastfetch/`
 * `rofi-wallpaper` → `~/.local/bin/`
 * `rofi-power` → `~/.local/bin/`
+
 you need to create a folder ~/Pictures/Wallpapers
 please make the script executeable
 ```bash
