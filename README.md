@@ -39,8 +39,8 @@ chmod +x ~/.local/bin/rofi-wallpaper ~/.local/bin/rofi-power
 | `SUPER + M` | Quit MangoWM |
 | `SUPER + Q` | Kill active window |
 # notice
-I dont guarantee that exact ram usage because alpine linux is so much lightweight than other normal distros, but it should be light.
-if the rofi-power doesnt work, maybe its because your in a systemd distro, so please change poweroff to shutdown, and grant your user root permission to shutdown/reboot/log out without needing root permission(sudo/doas)
-no shell
-please star it
-barless(you can add a bar but i dont provide it)
+* I dont guarantee that exact ram usage because alpine linux is so much lightweight than other normal distros, but it should be light.
+* if the rofi-power doesnt work, maybe its because your in a systemd distro, so please change poweroff to shutdown, and grant your user root permission to shutdown/reboot/log out without needing root permission(sudo/doas)
+* no shell
+* barless(you can add a bar but i dont provide it)
+* please star it
