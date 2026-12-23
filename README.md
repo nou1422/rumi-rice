@@ -29,16 +29,25 @@ chmod +x ~/.local/bin/rofi-wallpaper ~/.local/bin/rofi-power
 ```
 # keybinds
 | Keybind | Action |
-| :--- | :--- |
+
 | `SUPER + SHIFT + S` | Screenshot (`grim`) |
+
 | `SUPER + SHIFT + B` | Wallpaper switcher (`rofi-wallpaper`) |
+
 | `ALT + F4` | Power menu (`rofi-power`) |
+
 | `SUPER + R` | Reload config |
+
 | `ALT + Space` | App launcher (`rofi -show drun`) |
+
 | `SUPER + Return` | Terminal (`foot`) |
+
 | `ALT + Q` | Browser (`firefox`) |
+
 | `SUPER + M` | Quit MangoWM |
+
 | `SUPER + Q` | Kill active window |
+
 # notice
 * I dont guarantee that exact ram usage because alpine linux is so much lightweight than other normal distros, but it should be light.
 * if the rofi-power doesnt work, maybe its because your in a systemd distro, so please change poweroff to shutdown, and grant your user root permission to shutdown/reboot/log out without needing root permission(sudo/doas)
