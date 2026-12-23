@@ -29,6 +29,7 @@ chmod +x ~/.local/bin/rofi-wallpaper ~/.local/bin/rofi-power
 ```
 # keybinds
 | Keybind | Action |
+| :--- | :--- |
 | `SUPER + SHIFT + S` | Screenshot (`grim`) |
 | `SUPER + SHIFT + B` | Wallpaper switcher (`rofi-wallpaper`) |
 | `ALT + F4` | Power menu (`rofi-power`) |
