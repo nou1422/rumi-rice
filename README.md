@@ -16,7 +16,6 @@ I made this in alpine linux so i cant give an automated install script. But it s
 then, grab all of the files on the releases and then just put it where it belongs
 * `config.conf` → `~/.config/mango/`
 * `foot.ini` → `~/.config/foot/`
-* `colors-foot.ini` → `~/.config/wal/templates/`
 * `config.rasi` → `~/.config/rofi/`
 * `config.jsonc` → `~/.config/fastfetch/`
 * `rofi-wallpaper` → `~/.local/bin/`
