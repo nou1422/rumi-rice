@@ -55,3 +55,4 @@ chmod +x ~/.local/bin/rofi-wallpaper ~/.local/bin/rofi-power
 * no shell
 * barless(you can add a bar but i dont provide it)
 * please star it
+* $\color{red}{\text{i}}$ $\color{orange}{\text{havent}}$ $\color{yellow}{\text{tested}}$ $\color{limegreen}{\text{a}}$ $\color{deepskyblue}{\text{rainbow}}$ $\color{violet}{\text{wallpaper}}$
