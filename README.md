@@ -32,21 +32,13 @@ chmod +x ~/.local/bin/rofi-wallpaper ~/.local/bin/rofi-power
 | Keybind | Action |
 | :--- | :--- |
 | `SUPER + SHIFT + S` | Screenshot (`grim`) |
-
 | `SUPER + SHIFT + B` | Wallpaper switcher (`rofi-wallpaper`) |
-
 | `ALT + F4` | Power menu (`rofi-power`) |
-
 | `SUPER + R` | Reload config |
-
 | `ALT + Space` | App launcher (`rofi -show drun`) |
-
 | `SUPER + Return` | Terminal (`foot`) |
-
 | `ALT + Q` | Browser (`firefox`) |
-
 | `SUPER + M` | Quit MangoWM |
-
 | `SUPER + Q` | Kill active window |
 
 # notice
