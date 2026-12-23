@@ -13,6 +13,7 @@ I made this in alpine linux so i cant give an automated install script. But it s
 7. fastfetch(for w larp)
 8. spacemono nerd font
 9. grim(to screenshot the rice)
+
 then, grab all of the files on the releases and then just put it where it belongs
 * `config.conf` → `~/.config/mango/`
 * `foot.ini` → `~/.config/foot/`
