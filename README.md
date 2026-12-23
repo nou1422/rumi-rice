@@ -1,7 +1,6 @@
 # idk why i named it rumi
 Basically I made a color changing rice for mangowm
-<img width="1920" height="1080" alt="20261222_20h15m12s_grim" src="https://github.com/user-attachments/assets/fb1d92e3-ea93-43d6-9d19-5370ecbf174a" />
-<img width="1920" height="1080" alt="20261222_19h51m25s_grim" src="https://github.com/user-attachments/assets/1560c26b-f692-487f-80f1-ce9d9acd41b8" />
+<img width="1920" height="1080" alt="20261222_19h51m25s_grim" src="https://github.com/user-attachments/assets/650694f7-e6af-47ec-8569-656354c6e855" />
 <img width="1920" height="1080" alt="20261222_20h09m21s_grim" src="https://github.com/user-attachments/assets/6223b927-a8d2-4d1d-88af-64bfbb92408b" />
 <img width="1920" height="1080" alt="20261221_19h09m08s_grim" src="https://github.com/user-attachments/assets/6fa0a6ec-71c8-4092-844e-f65489082e02" />
 # how to install
